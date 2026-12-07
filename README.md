@@ -53,7 +53,7 @@
 
 1. Python 3.10 или выше, библиотеки:
 
-       pip install pandas numpy xlsxwriter openpyxl
+       pip install -r requirements.txt
 
 2. В терминале из папки с проектом:
 
